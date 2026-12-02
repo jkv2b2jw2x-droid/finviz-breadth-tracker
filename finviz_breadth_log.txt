@@ -278,3 +278,9 @@ FinvizBreadthError: Finviz returned a blocking or verification page.
 2026-11-26 17:14:08,068 INFO Updated finviz_breadth.csv and finviz_breadth.xlsx with columns: ['Date', 'New High', 'New High %', 'New Low', 'New Low %', 'Advancing', 'Advancing %', 'Declining', 'Declining %']
 2026-11-26 17:14:08,596 INFO Telegram delivery completed successfully.
 2026-11-26 17:14:08,597 INFO Finviz breadth update completed successfully.
+2026-12-02 03:22:23,178 INFO Starting Finviz breadth update.
+2026-12-02 03:22:23,178 INFO Using latest completed NYSE session date: 2026-12-01
+2026-12-02 03:22:23,473 INFO Extracted breadth values: {'New High': {'count': '94', 'percent': '40.9%'}, 'New Low': {'count': '136', 'percent': '59.1%'}, 'Advancing': {'count': '2931', 'percent': '52.7%'}, 'Declining': {'count': '2423', 'percent': '43.5%'}}
+2026-12-02 03:22:23,484 INFO Updated finviz_breadth.csv and finviz_breadth.xlsx with columns: ['Date', 'New High', 'New High %', 'New Low', 'New Low %', 'Advancing', 'Advancing %', 'Declining', 'Declining %']
+2026-12-02 03:22:23,930 INFO Telegram delivery completed successfully.
+2026-12-02 03:22:23,930 INFO Finviz breadth update completed successfully.
